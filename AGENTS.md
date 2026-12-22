@@ -28,3 +28,8 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Store architecture
+- Keep the storefront on TanStack file routes and reusable modules under `src/components/store`; this preserves real navigation and shared editorial styling.
+- Store catalog, institutional content, submissions and private visitor carts in Lovable Cloud; use authenticated ownership for carts and protected `user_roles` for administration.
+- Payments, shipping and orders remain unintegrated until explicitly requested; never fabricate external transactions or product certifications.

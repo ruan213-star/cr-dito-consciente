@@ -10,33 +10,193 @@
 
 import { Route as rootRouteImport } from './routes/__root'
 import { Route as IndexRouteImport } from './routes/index'
+import { Route as AdminRouteImport } from './routes/admin'
+import { Route as AtendimentoRouteImport } from './routes/atendimento'
+import { Route as CheckoutRouteImport } from './routes/checkout'
+import { Route as ColecoesRouteImport } from './routes/colecoes'
+import { Route as FavoritosRouteImport } from './routes/favoritos'
+import { Route as NossaHistoriaRouteImport } from './routes/nossa-historia'
+import { Route as PerguntasFrequentesRouteImport } from './routes/perguntas-frequentes'
+import { Route as RedefinirSenhaRouteImport } from './routes/redefinir-senha'
+import { Route as SacolaRouteImport } from './routes/sacola'
+import { Route as CategoriaSlugRouteImport } from './routes/categoria.$slug'
+import { Route as PoliticasSlugRouteImport } from './routes/politicas.$slug'
+import { Route as ProdutoSlugRouteImport } from './routes/produto.$slug'
 
 const IndexRoute = IndexRouteImport.update({
   id: '/',
   path: '/',
   getParentRoute: () => rootRouteImport,
 } as any)
+const AdminRoute = AdminRouteImport.update({
+  id: '/admin',
+  path: '/admin',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const AtendimentoRoute = AtendimentoRouteImport.update({
+  id: '/atendimento',
+  path: '/atendimento',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const CheckoutRoute = CheckoutRouteImport.update({
+  id: '/checkout',
+  path: '/checkout',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ColecoesRoute = ColecoesRouteImport.update({
+  id: '/colecoes',
+  path: '/colecoes',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const FavoritosRoute = FavoritosRouteImport.update({
+  id: '/favoritos',
+  path: '/favoritos',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const NossaHistoriaRoute = NossaHistoriaRouteImport.update({
+  id: '/nossa-historia',
+  path: '/nossa-historia',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const PerguntasFrequentesRoute = PerguntasFrequentesRouteImport.update({
+  id: '/perguntas-frequentes',
+  path: '/perguntas-frequentes',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const RedefinirSenhaRoute = RedefinirSenhaRouteImport.update({
+  id: '/redefinir-senha',
+  path: '/redefinir-senha',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const SacolaRoute = SacolaRouteImport.update({
+  id: '/sacola',
+  path: '/sacola',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const CategoriaSlugRoute = CategoriaSlugRouteImport.update({
+  id: '/categoria/$slug',
+  path: '/categoria/$slug',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const PoliticasSlugRoute = PoliticasSlugRouteImport.update({
+  id: '/politicas/$slug',
+  path: '/politicas/$slug',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ProdutoSlugRoute = ProdutoSlugRouteImport.update({
+  id: '/produto/$slug',
+  path: '/produto/$slug',
+  getParentRoute: () => rootRouteImport,
+} as any)
 
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
+  '/admin': typeof AdminRoute
+  '/atendimento': typeof AtendimentoRoute
+  '/checkout': typeof CheckoutRoute
+  '/colecoes': typeof ColecoesRoute
+  '/favoritos': typeof FavoritosRoute
+  '/nossa-historia': typeof NossaHistoriaRoute
+  '/perguntas-frequentes': typeof PerguntasFrequentesRoute
+  '/redefinir-senha': typeof RedefinirSenhaRoute
+  '/sacola': typeof SacolaRoute
+  '/categoria/$slug': typeof CategoriaSlugRoute
+  '/politicas/$slug': typeof PoliticasSlugRoute
+  '/produto/$slug': typeof ProdutoSlugRoute
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
+  '/admin': typeof AdminRoute
+  '/atendimento': typeof AtendimentoRoute
+  '/checkout': typeof CheckoutRoute
+  '/colecoes': typeof ColecoesRoute
+  '/favoritos': typeof FavoritosRoute
+  '/nossa-historia': typeof NossaHistoriaRoute
+  '/perguntas-frequentes': typeof PerguntasFrequentesRoute
+  '/redefinir-senha': typeof RedefinirSenhaRoute
+  '/sacola': typeof SacolaRoute
+  '/categoria/$slug': typeof CategoriaSlugRoute
+  '/politicas/$slug': typeof PoliticasSlugRoute
+  '/produto/$slug': typeof ProdutoSlugRoute
 }
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
   '/': typeof IndexRoute
+  '/admin': typeof AdminRoute
+  '/atendimento': typeof AtendimentoRoute
+  '/checkout': typeof CheckoutRoute
+  '/colecoes': typeof ColecoesRoute
+  '/favoritos': typeof FavoritosRoute
+  '/nossa-historia': typeof NossaHistoriaRoute
+  '/perguntas-frequentes': typeof PerguntasFrequentesRoute
+  '/redefinir-senha': typeof RedefinirSenhaRoute
+  '/sacola': typeof SacolaRoute
+  '/categoria/$slug': typeof CategoriaSlugRoute
+  '/politicas/$slug': typeof PoliticasSlugRoute
+  '/produto/$slug': typeof ProdutoSlugRoute
 }
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
-  fullPaths: '/'
+  fullPaths:
+    | '/'
+    | '/admin'
+    | '/atendimento'
+    | '/checkout'
+    | '/colecoes'
+    | '/favoritos'
+    | '/nossa-historia'
+    | '/perguntas-frequentes'
+    | '/redefinir-senha'
+    | '/sacola'
+    | '/categoria/$slug'
+    | '/politicas/$slug'
+    | '/produto/$slug'
   fileRoutesByTo: FileRoutesByTo
-  to: '/'
-  id: '__root__' | '/'
+  to:
+    | '/'
+    | '/admin'
+    | '/atendimento'
+    | '/checkout'
+    | '/colecoes'
+    | '/favoritos'
+    | '/nossa-historia'
+    | '/perguntas-frequentes'
+    | '/redefinir-senha'
+    | '/sacola'
+    | '/categoria/$slug'
+    | '/politicas/$slug'
+    | '/produto/$slug'
+  id:
+    | '__root__'
+    | '/'
+    | '/admin'
+    | '/atendimento'
+    | '/checkout'
+    | '/colecoes'
+    | '/favoritos'
+    | '/nossa-historia'
+    | '/perguntas-frequentes'
+    | '/redefinir-senha'
+    | '/sacola'
+    | '/categoria/$slug'
+    | '/politicas/$slug'
+    | '/produto/$slug'
   fileRoutesById: FileRoutesById
 }
 export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
+  AdminRoute: typeof AdminRoute
+  AtendimentoRoute: typeof AtendimentoRoute
+  CheckoutRoute: typeof CheckoutRoute
+  ColecoesRoute: typeof ColecoesRoute
+  FavoritosRoute: typeof FavoritosRoute
+  NossaHistoriaRoute: typeof NossaHistoriaRoute
+  PerguntasFrequentesRoute: typeof PerguntasFrequentesRoute
+  RedefinirSenhaRoute: typeof RedefinirSenhaRoute
+  SacolaRoute: typeof SacolaRoute
+  CategoriaSlugRoute: typeof CategoriaSlugRoute
+  PoliticasSlugRoute: typeof PoliticasSlugRoute
+  ProdutoSlugRoute: typeof ProdutoSlugRoute
 }
 
 declare module '@tanstack/react-router' {
@@ -48,11 +208,107 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof IndexRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/admin': {
+      id: '/admin'
+      path: '/admin'
+      fullPath: '/admin'
+      preLoaderRoute: typeof AdminRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/atendimento': {
+      id: '/atendimento'
+      path: '/atendimento'
+      fullPath: '/atendimento'
+      preLoaderRoute: typeof AtendimentoRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/checkout': {
+      id: '/checkout'
+      path: '/checkout'
+      fullPath: '/checkout'
+      preLoaderRoute: typeof CheckoutRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/colecoes': {
+      id: '/colecoes'
+      path: '/colecoes'
+      fullPath: '/colecoes'
+      preLoaderRoute: typeof ColecoesRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/favoritos': {
+      id: '/favoritos'
+      path: '/favoritos'
+      fullPath: '/favoritos'
+      preLoaderRoute: typeof FavoritosRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/nossa-historia': {
+      id: '/nossa-historia'
+      path: '/nossa-historia'
+      fullPath: '/nossa-historia'
+      preLoaderRoute: typeof NossaHistoriaRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/perguntas-frequentes': {
+      id: '/perguntas-frequentes'
+      path: '/perguntas-frequentes'
+      fullPath: '/perguntas-frequentes'
+      preLoaderRoute: typeof PerguntasFrequentesRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/redefinir-senha': {
+      id: '/redefinir-senha'
+      path: '/redefinir-senha'
+      fullPath: '/redefinir-senha'
+      preLoaderRoute: typeof RedefinirSenhaRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/sacola': {
+      id: '/sacola'
+      path: '/sacola'
+      fullPath: '/sacola'
+      preLoaderRoute: typeof SacolaRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/categoria/$slug': {
+      id: '/categoria/$slug'
+      path: '/categoria/$slug'
+      fullPath: '/categoria/$slug'
+      preLoaderRoute: typeof CategoriaSlugRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/politicas/$slug': {
+      id: '/politicas/$slug'
+      path: '/politicas/$slug'
+      fullPath: '/politicas/$slug'
+      preLoaderRoute: typeof PoliticasSlugRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/produto/$slug': {
+      id: '/produto/$slug'
+      path: '/produto/$slug'
+      fullPath: '/produto/$slug'
+      preLoaderRoute: typeof ProdutoSlugRouteImport
+      parentRoute: typeof rootRouteImport
+    }
   }
 }
 
 const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
+  AdminRoute: AdminRoute,
+  AtendimentoRoute: AtendimentoRoute,
+  CheckoutRoute: CheckoutRoute,
+  ColecoesRoute: ColecoesRoute,
+  FavoritosRoute: FavoritosRoute,
+  NossaHistoriaRoute: NossaHistoriaRoute,
+  PerguntasFrequentesRoute: PerguntasFrequentesRoute,
+  RedefinirSenhaRoute: RedefinirSenhaRoute,
+  SacolaRoute: SacolaRoute,
+  CategoriaSlugRoute: CategoriaSlugRoute,
+  PoliticasSlugRoute: PoliticasSlugRoute,
+  ProdutoSlugRoute: ProdutoSlugRoute,
 }
 export const routeTree = rootRouteImport
   ._addFileChildren(rootRouteChildren)
